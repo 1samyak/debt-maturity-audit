@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-31",
+  "reported_principal": 1000,
+  "unrestricted_cash": 120,
+  "maturities": [
+    {
+      "payment_id": "p1",
+      "lender": "Lender A",
+      "due_date": "2026-12-31",
+      "principal": 50
+    },
+    {
+      "payment_id": "p2",
+      "lender": "Lender A",
+      "due_date": "2027-09-30",
+      "principal": 300
+    },
+    {
+      "payment_id": "p3",
+      "lender": "Lender B",
+      "due_date": "2028-12-30",
+      "principal": 250
+    },
+    {
+      "payment_id": "p4",
+      "lender": "Lender B",
+      "due_date": "2032-12-31",
+      "principal": 400
+    }
+  ]
+}
